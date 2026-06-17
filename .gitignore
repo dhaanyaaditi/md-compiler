@@ -1,0 +1,6 @@
+build/
+*.o
+*.html
+!examples/*.html
+.cache/
+*.save
